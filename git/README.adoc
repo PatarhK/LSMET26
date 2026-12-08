@@ -137,7 +137,7 @@ gh auth login
 +
 [source,bash]
 ----
-gh repo fork svialuvsq/methodo26 --clone
+gh repo fork svialuvsq/LSMET26 --clone
 ----
 +
 Quels effets a eu cette commande sur votre compte GitHub et sur votre répertoire local?
